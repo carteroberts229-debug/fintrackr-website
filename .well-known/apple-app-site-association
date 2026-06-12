@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["KVB3G8U466.com.carterroberts.finsavr"],
+        "components": [
+          { "/": "/plaid-oauth", "comment": "Plaid Hosted Link OAuth return" },
+          { "/": "/plaid-oauth*", "comment": "Plaid Hosted Link OAuth return (with query)" }
+        ]
+      }
+    ]
+  }
+}

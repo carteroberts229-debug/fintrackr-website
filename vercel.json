@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/plaid-oauth", "destination": "/plaid-oauth.html" }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+    }
+  ]
+}
