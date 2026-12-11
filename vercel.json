@@ -1,11 +1,41 @@
 {
   "rewrites": [
-    { "source": "/plaid-oauth", "destination": "/plaid-oauth.html" }
+    {
+      "source": "/plaid-oauth",
+      "destination": "/plaid-oauth.html"
+    }
   ],
   "headers": [
     {
       "source": "/.well-known/apple-app-site-association",
-      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/faq.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/help.html",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/help",
+      "destination": "/#faq",
+      "permanent": true
     }
   ]
 }
