@@ -214,65 +214,6 @@
 
     @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* PRICING */
-    .pricing-section { padding: 7rem 5%; }
-    .pricing-inner { max-width: 860px; margin: 0 auto; text-align: center; }
-    .pricing-inner .section-sub { margin: 0 auto; }
-    .pricing-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
-      margin-top: 3.5rem; text-align: left;
-    }
-    .price-card {
-      position: relative; display: flex; flex-direction: column;
-      background: var(--white); border: 1.5px solid rgba(0,0,0,0.09);
-      border-radius: 24px; padding: 2.25rem 2rem 2rem;
-    }
-    .price-card.featured {
-      background: var(--green-dark); border-color: var(--green-dark); color: var(--white);
-      box-shadow: 0 18px 44px rgba(26,92,42,0.26);
-    }
-    .price-flag {
-      position: absolute; top: 0; left: 2rem; transform: translateY(-50%);
-      background: #4ADE80; color: #0b3217;
-      font-size: 0.8rem; font-weight: 700; padding: 0.4rem 0.9rem; border-radius: 100px;
-    }
-    .price-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 1rem; }
-    .price-amount { display: flex; align-items: baseline; gap: 0.4rem; }
-    .price-num { font-size: 3.25rem; font-weight: 800; letter-spacing: -0.035em; line-height: 1; font-variant-numeric: tabular-nums; }
-    .price-per { font-size: 1rem; font-weight: 500; color: var(--gray); }
-    .price-detail { font-size: 0.9rem; color: var(--gray); line-height: 1.6; margin: 0.75rem 0 1.5rem; }
-    .price-trial {
-      display: flex; align-items: center; gap: 0.6rem;
-      background: var(--green-light); color: var(--green-dark);
-      font-size: 0.95rem; font-weight: 700;
-      padding: 0.8rem 1rem; border-radius: 12px; margin: auto 0 1.25rem;
-    }
-    .price-trial svg { width: 16px; height: 16px; flex-shrink: 0; }
-    .price-btn {
-      display: block; text-align: center; text-decoration: none;
-      background: var(--black); color: var(--white);
-      font-size: 0.95rem; font-weight: 700; padding: 0.95rem 1.5rem; border-radius: 100px;
-      transition: background 0.2s;
-    }
-    .price-btn:hover { background: var(--green-dark); }
-    .price-btn:focus-visible { outline: 3px solid #4ADE80; outline-offset: 3px; }
-    .featured .price-per, .featured .price-detail { color: rgba(255,255,255,0.82); }
-    .featured .price-trial { background: rgba(255,255,255,0.12); color: var(--white); }
-    .featured .price-btn { background: var(--white); color: var(--green-dark); }
-    .featured .price-btn:hover { background: #dcfce7; }
-    .price-includes { margin-top: 3rem; }
-    .price-includes h3 { font-size: 1rem; font-weight: 700; color: var(--black); margin-bottom: 1.1rem; }
-    .price-includes ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem 1.75rem; max-width: 680px; margin: 0 auto; }
-    .price-includes li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.925rem; color: var(--gray-dark); }
-    .price-includes svg { width: 15px; height: 15px; flex-shrink: 0; color: var(--green-mid); }
-    .price-terms { font-size: 0.85rem; color: var(--gray); line-height: 1.7; max-width: 560px; margin: 2.25rem auto 0; }
-
-    @media (max-width: 720px) {
-      .pricing-section { padding: 5rem 5%; }
-      .pricing-grid { grid-template-columns: 1fr; gap: 2rem; max-width: 440px; margin-left: auto; margin-right: auto; }
-      .price-includes ul { display: inline-flex; flex-direction: column; align-items: flex-start; }
-    }
-
     /* FAQ SECTION */
     .faq-section {
       background: var(--gray-light);
@@ -333,7 +274,6 @@
     </a>
     <ul class="nav-links">
       <li><a href="#features">Features</a></li>
-      <li><a href="#pricing">Pricing</a></li>
       <li><a href="privacy.html">Privacy</a></li>
       <li><a href="terms.html">Terms</a></li>
       <li><a href="faq.html">FAQ</a></li>
@@ -373,45 +313,6 @@
     </div>
   </div>
 
-
-  <section class="pricing-section" id="pricing">
-    <div class="pricing-inner">
-      <h2 class="section-title">Try it <em>free</em> for 3 days.</h2>
-      <p class="section-sub">Pick monthly or yearly. Both plans include everything in FinSavr Pro.</p>
-
-      <div class="pricing-grid">
-        <div class="price-card">
-          <h3 class="price-name">Monthly</h3>
-          <div class="price-amount"><span class="price-num">$7.99</span><span class="price-per">/ month</span></div>
-          <p class="price-detail">Pay month to month.</p>
-          <div class="price-trial"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>3-day free trial</div>
-          <a href="https://apps.apple.com/app/finsavr/id6763809205" class="price-btn" aria-label="Start 3-day free trial, monthly plan">Start free trial</a>
-        </div>
-
-        <div class="price-card featured">
-          <div class="price-flag">Save 47%</div>
-          <h3 class="price-name">Yearly</h3>
-          <div class="price-amount"><span class="price-num">$49.99</span><span class="price-per">/ year</span></div>
-          <p class="price-detail">About $4.17 a month, billed once a year.</p>
-          <div class="price-trial"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>3-day free trial</div>
-          <a href="https://apps.apple.com/app/finsavr/id6763809205" class="price-btn" aria-label="Start 3-day free trial, yearly plan">Start free trial</a>
-        </div>
-      </div>
-
-      <div class="price-includes">
-        <h3>Included in both plans</h3>
-        <ul>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Unlimited bank connections</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Full transaction history</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Unlimited budgets</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Full spending insights</li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Unlimited AI coaching</li>
-        </ul>
-      </div>
-
-      <p class="price-terms">After 3 days, your plan renews automatically at the price shown until you cancel. To avoid being charged, cancel in your iPhone's Settings at least 24 hours before the trial ends.</p>
-    </div>
-  </section>
 
   <section class="faq-section" id="faq">
     <div class="faq-section-inner">
